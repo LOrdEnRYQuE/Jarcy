@@ -153,7 +153,7 @@ export default function Cart() {
                           {/* Price + Remove */}
                           <div className="text-right shrink-0">
                             <p className="text-sm font-bold text-ink">
-                              ${(item.price * item.quantity).toFixed(2)}
+                              £{(item.price * item.quantity).toFixed(2)}
                             </p>
                             <button
                               onClick={() => removeItem(item.id)}
@@ -177,24 +177,24 @@ export default function Cart() {
                   <div className="mb-6">
                     <div className="flex justify-between items-end mb-2">
                        <p className="text-[10px] uppercase tracking-widest text-ink/40">
-                         {subtotal < 75 ? `Add $${(75 - subtotal).toFixed(2)} for free shipping` : "You qualify for free shipping"}
+                         {subtotal < 50 ? `Add £${(50 - subtotal).toFixed(2)} for free shipping` : "You qualify for free shipping"}
                        </p>
                        <p className="text-[10px] font-bold text-ink/60">
-                         {Math.min(100, Math.round((subtotal / 75) * 100))}%
+                         {Math.min(100, Math.round((subtotal / 50) * 100))}%
                        </p>
                     </div>
                     <div className="h-1 w-full bg-ink/5 relative overflow-hidden">
                       <motion.div 
                         initial={{ width: 0 }}
-                        animate={{ width: `${Math.min(100, (subtotal / 75) * 100)}%` }}
-                        className={`h-full transition-colors duration-500 ${subtotal >= 75 ? "bg-gold" : "bg-ink/30"}`}
+                        animate={{ width: `${Math.min(100, (subtotal / 50) * 100)}%` }}
+                        className={`h-full transition-colors duration-500 ${subtotal >= 50 ? "bg-gold" : "bg-ink/30"}`}
                       />
                     </div>
                   </div>
 
                   <div className="flex justify-between text-xs uppercase tracking-widest mb-4">
                     <span className="text-ink/50">Subtotal</span>
-                    <span className="font-bold text-ink">${subtotal.toFixed(2)}</span>
+                    <span className="font-bold text-ink">£{subtotal.toFixed(2)}</span>
                   </div>
                   <p className="text-[10px] text-ink/30 uppercase tracking-widest mb-5 text-center">
                     Taxes &amp; shipping calculated at checkout
@@ -213,7 +213,7 @@ export default function Cart() {
                     className="w-full py-4 bg-ink text-cream text-xs font-bold uppercase tracking-widest hover:bg-gold hover:text-ink transition-colors disabled:opacity-30 cursor-pointer border-none flex items-center justify-center gap-2 relative"
                   >
                     <span className={isCheckingOut ? "opacity-0" : ""}>
-                      Checkout — ${subtotal.toFixed(2)}
+                      Checkout — £{subtotal.toFixed(2)}
                     </span>
                     {isCheckingOut && (
                       <div className="absolute inset-0 flex items-center justify-center">

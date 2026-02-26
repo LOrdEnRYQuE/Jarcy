@@ -39,8 +39,8 @@ export const PRODUCTS: Product[] = [
     slug: "glass",
     name: "01 Glass",
     shade_family: "clear",
-    price: 34,
-    currency: "USD",
+    price: 28,
+    currency: "GBP",
     short_description: "The original crystal-clear, reflective glass finish.",
     description:
       "Pure, luminous, and weightless. The Glass formula amplifies your natural lip colour with a mirror-like shine that never feels heavy. A capsule staple.",
@@ -65,15 +65,15 @@ export const PRODUCTS: Product[] = [
     ],
     seo_title: "01 Glass Lip Oil — Crystal-Clear Shine | JARCY",
     seo_description:
-      "The original Jarcy Glass Lip Oil. Crystal-clear, mirror-like shine with deep botanical hydration. $34.",
+      "The original Jarcy Glass Lip Oil. Crystal-clear, mirror-like shine with deep botanical hydration. £28.",
   },
   {
     id: "shade-rose",
     slug: "petal",
     name: "02 Petal",
     shade_family: "rose",
-    price: 34,
-    currency: "USD",
+    price: 28,
+    currency: "GBP",
     short_description: "A delicate sheer wash of romantic rose pink.",
     description:
       "Soft. Ethereal. Effortless. Petal lays a translucent veil of romantic pink over your natural lip tone, catching every ray of light with a glass-like glow.",
@@ -98,15 +98,15 @@ export const PRODUCTS: Product[] = [
     ],
     seo_title: "02 Petal Lip Oil — Sheer Rose Pink | JARCY",
     seo_description:
-      "Jarcy Petal Lip Oil. A sheer, romantic rose tint with glass-like shine. Buildable colour payoff. $34.",
+      "Jarcy Petal Lip Oil. A sheer, romantic rose tint with glass-like shine. Buildable colour payoff. £28.",
   },
   {
     id: "shade-peach",
     slug: "nectar",
     name: "03 Nectar",
     shade_family: "peach",
-    price: 34,
-    currency: "USD",
+    price: 28,
+    currency: "GBP",
     short_description: "A sun-kissed peach coral for a healthy, vibrant glow.",
     description:
       "Ripe. Radiant. Alive. Nectar fuses a warm peach glow with the architectural shine Jarcy is known for. The perfect hint of colour for effortless summer-year-round skin.",
@@ -131,15 +131,15 @@ export const PRODUCTS: Product[] = [
     ],
     seo_title: "03 Nectar Lip Oil — Peach Coral Glow | JARCY",
     seo_description:
-      "Jarcy Nectar Lip Oil. A warm peach coral tint with glass-like shine. Perfect for a healthy, sun-kissed look. $34.",
+      "Jarcy Nectar Lip Oil. A warm peach coral tint with glass-like shine. Perfect for a healthy, sun-kissed look. £28.",
   },
   {
     id: "shade-espresso",
     slug: "mocha",
     name: "04 Mocha",
     shade_family: "mocha",
-    price: 34,
-    currency: "USD",
+    price: 28,
+    currency: "GBP",
     short_description: "A deep, translucent brown for sophisticated, bold depth.",
     description:
       "The statement shade. Mocha layers deep, translucent brown into a glossy architectural finish that commands a room. For when effortless needs a sharp edge.",
@@ -164,7 +164,7 @@ export const PRODUCTS: Product[] = [
     ],
     seo_title: "04 Mocha Lip Oil — Deep Brown Glass Finish | JARCY",
     seo_description:
-      "Jarcy Mocha Lip Oil. A deep, translucent brown for sophisticated depth and a glass-like shine. $34.",
+      "Jarcy Mocha Lip Oil. A deep, translucent brown for sophisticated depth and a glass-like shine. £28.",
   },
 ];
 

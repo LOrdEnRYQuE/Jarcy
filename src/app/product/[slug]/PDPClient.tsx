@@ -131,9 +131,8 @@ export default function PDPClient({ product, relatedProducts }: Props) {
               {product.description}
             </p>
 
-            {/* Price */}
             <div className="flex items-baseline gap-3 mb-8">
-              <span className="text-2xl font-bold">${product.price}.00</span>
+              <span className="text-2xl font-bold">£{product.price}.00</span>
               <span className="text-xs uppercase tracking-widest font-bold text-ink/40">
                 {product.currency} · Tax included
               </span>
@@ -181,7 +180,7 @@ export default function PDPClient({ product, relatedProducts }: Props) {
             {/* Trust signals */}
             <div className="mt-6 grid grid-cols-3 gap-4 text-center border-y border-ink/10 py-5">
               {[
-                { icon: Truck, label: "Free over $50" },
+                { icon: Truck, label: "Free over £50" },
                 { icon: RotateCcw, label: "30-day returns" },
                 { icon: Shield, label: "Secure checkout" },
               ].map(({ icon: Icon, label }) => (
@@ -368,7 +367,7 @@ export default function PDPClient({ product, relatedProducts }: Props) {
                       </p>
                       <p className="text-xs text-ink/50 mt-1">{p.short_description}</p>
                     </div>
-                    <span className="text-sm font-bold">${p.price}</span>
+                    <span className="text-sm font-bold">£{p.price}</span>
                   </div>
                 </Link>
               ))}

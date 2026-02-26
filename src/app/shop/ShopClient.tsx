@@ -134,7 +134,7 @@ export default function ShopClient({ products }: { products: Product[] }) {
                       {FINISH_COLORS[product.finish]}
                     </p>
                   </Link>
-                  <span className="text-sm font-bold opacity-80">${product.price}</span>
+                  <span className="text-sm font-bold opacity-80">£{product.price}</span>
                 </div>
 
                 <div className="flex items-center justify-between gap-4 mt-2">

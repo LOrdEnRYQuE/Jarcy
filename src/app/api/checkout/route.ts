@@ -26,7 +26,7 @@ export async function POST(req: Request) {
     // Format items for Stripe Checkout
     const lineItems = items.map((item: CheckoutItem) => ({
       price_data: {
-        currency: 'usd',
+        currency: 'gbp',
         product_data: {
           name: item.name,
           images: [new URL(item.image, process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').toString()],

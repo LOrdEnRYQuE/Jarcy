@@ -12,7 +12,7 @@ export default function AnnouncementBar() {
       <div className="flex items-center gap-6 overflow-hidden whitespace-nowrap">
         <div className="flex items-center gap-6 animate-infinite-scroll">
           <p className="text-[9px] uppercase tracking-[0.4em] font-bold">
-            Free Worldwide Shipping on Orders Over $75
+            Free Worldwide Shipping on Orders Over £50 / €60
           </p>
           <span className="text-gold">•</span>
           <p className="text-[9px] uppercase tracking-[0.4em] font-bold">

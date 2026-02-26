@@ -96,7 +96,7 @@ export default function ShadeSelector() {
               }`}
             >
               <ShoppingBag size={16} strokeWidth={1.5} />
-              Add to Cart — $34
+              Add to Cart — £28
             </button>
 
             <Link
